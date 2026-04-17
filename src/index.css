@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-secondary-container: #42526e;
+  --color-on-error: #fff7f6;
+  --color-on-primary-container: #004ab9;
+  --color-surface-container-lowest: #ffffff;
+  --color-primary-fixed-dim: #c6d3ff;
+  --color-error: #9f403d;
+  --color-on-secondary-fixed-variant: #4c5c78;
+  --color-surface-container-highest: #dbe4ea;
+  --color-surface-container-high: #e2e9ee;
+  --color-secondary-dim: #445470;
+  --color-outline-variant: #aab3b9;
+  --color-surface-container-low: #f1f4f7;
+  --color-tertiary-fixed: #e3dbfd;
+  --color-on-surface-variant: #586065;
+  --color-on-background: #2b3438;
+  --color-surface-tint: #0c56d0;
+  --color-on-error-container: #752121;
+  --color-on-tertiary: #fcf7ff;
+  --color-background: #f8f9fb;
+  --color-surface-variant: #dbe4ea;
+  --color-inverse-on-surface: #9b9d9f;
+  --color-on-tertiary-fixed: #3f3a54;
+  --color-secondary: #4f607c;
+  --color-error-dim: #4e0309;
+  --color-inverse-primary: #5c8bff;
+  --color-surface-dim: #d1dce2;
+  --color-surface-bright: #f8f9fb;
+  --color-inverse-surface: #0c0f10;
+  --color-secondary-fixed-dim: #c4d5f7;
+  --color-on-primary-fixed: #003993;
+  --color-on-primary-fixed-variant: #0253cd;
+  --color-outline: #737c81;
+  --color-secondary-container: #d6e3ff;
+  --color-on-surface: #2b3438;
+  --color-tertiary-fixed-dim: #d5cdee;
+  --color-primary-fixed: #dae2ff;
+  --color-on-tertiary-fixed-variant: #5c5672;
+  --color-on-secondary-fixed: #30405b;
+  --color-on-tertiary-container: #524c68;
+  --color-tertiary-container: #e3dbfd;
+  --color-surface: #f8f9fb;
+  --color-error-container: #fe8983;
+  --color-on-secondary: #f8f8ff;
+  --color-surface-container: #eaeef2;
+  --color-secondary-fixed: #d6e3ff;
+  --color-on-primary: #f8f7ff;
+  --color-primary-dim: #004aba;
+  --color-tertiary-dim: #554f6b;
+  --color-primary: #0c56d0;
+  --color-tertiary: #615b77;
+  --color-primary-container: #dae2ff;
+
+  --font-headline: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-background text-on-surface;
+  }
+  
+  h1, h2, h3 {
+    @apply font-headline;
+  }
+}
+
+.glass-header {
+  backdrop-filter: blur(20px);
+}
+
+.custom-easing {
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(12, 86, 208, 0.1);
+  border-color: #0c56d0 !important;
+}
+
+.ghost-border {
+  border: 1px solid rgba(170, 179, 185, 0.15);
+}
